@@ -61,3 +61,5 @@ curl -v -s -o/dev/null -H "Host: dev.example.com" http://193.0.0.0/
 Add this line to config.php to clear all cache fast.
 
 define ( 'CDN_GLOBAL_EXPIRY' , '2013-01-30 00:00:00 GMT' );
+
+**Official status:** Officially Approved for Exponential 6.
